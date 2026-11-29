@@ -31,6 +31,7 @@
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/Rushikesh4567/Leetcode/tree/master/0007-reverse-integer) |
 | [0069-sqrtx](https://github.com/Rushikesh4567/Leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Rushikesh4567/Leetcode/tree/master/0268-missing-number) |
 | [0441-arranging-coins](https://github.com/Rushikesh4567/Leetcode/tree/master/0441-arranging-coins) |
